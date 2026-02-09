@@ -1,0 +1,5 @@
+simple-salesforce
+pyjwt
+requests
+cryptography
+python-dotenv
